@@ -17,6 +17,8 @@ Supported: 1.70 (`pak0` … `pak2`), and 1.70 with the patch archives `pak3` / `
 
 ## G2 — The whole game (engine H5)
 - [ ] Every level, the bosses, the menus as the original draws them, the saves and high scores (`game.bin`)
+      (2026-10-25: the menus on, in AirStrike 3D's look: the main menu with its banner, the quit confirmation, the
+      pause menu; the progress' defaults, the helicopters and levels)
 - [ ] Its differences from the other two games (as data or in this repo)
 
 ## G3 — Enhancements (engine H6; each off by default, in the game's own options menus)

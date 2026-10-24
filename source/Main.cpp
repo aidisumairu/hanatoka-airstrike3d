@@ -5,6 +5,8 @@
 #include "airstrike/game/AirStrikeGame.h"
 #include "hanatoka/app/Main.h"
 
+#include <string>
+
 
 namespace
 {
@@ -17,6 +19,16 @@ namespace
 		title.mInfo.mVersion = "0.1.0";
 		title.mEngine = hanatoka::airstrike::EngineVersion::AirStrike3D;
 		title.mLogoImage = "";
+		// Its own menus (docs/game/menus.md "AirStrike 3D's menus": the main menu, the quit confirmation and the pause menu
+		// so far) and the progress' defaults (game.bin's tables in the executable, 32-byte names and an open flag: the
+		// helicopters 0x456660, the levels 0x456840)
+		title.mMenus = true;
+		title.mMenuLook = hanatoka::airstrike::MenuLook::AirStrike3D;
+		title.mProgress.mHelicopters = { { "p_apache", true }, { "p_comanche", false }, { "p_apache_white", false },
+			{ "p_apache_impala", false }, { "p_comanche_white", false }, { "p_comanche_lava", false }, { "p_apache_blue", false },
+			{ "p_comanche_sand", false }, { "p_comanche_blue", false }, { "p_comanche_green", false } };
+		for (int level = 1; level <= 20; ++level)
+			title.mProgress.mLevels.push_back({ "mission" + std::to_string(level), level == 1 });
 		title.mVersions.push_back({ "1.70 (with the patch archives pak3, pak4)", {
 			{ "data/pak0.apk", "7dccc419306cf4ba2a5864f7d439399b013781cc" },
 			{ "data/pak1.apk", "b14737d501e32d78c23571bb77a79d39591fd3f0" },
