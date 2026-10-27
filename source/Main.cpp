@@ -1,5 +1,6 @@
 /*
-*	AirStrike 3D: the title's description (supported versions by their archives' SHA-1) on the AirStrike module.
+*	AirStrike 3D: the title's description (supported versions by their archives' SHA-1; their data files,
+*	files-*.inc, set up a zip in any layout) on the AirStrike module.
 */
 
 #include "airstrike/game/AirStrikeGame.h"
@@ -25,7 +26,7 @@ namespace
 		title.mMenus = true;
 		title.mMenuLook = hanatoka::airstrike::MenuLook::AirStrike3D;
 		// The executable its game's end text is read from (0x424520's lines): the October 2007 build with the startup fix
-		title.mExecutable = { "AirStrike3D.exe", "2c9da0a69cf0000ed22b75b04c4e47151030a320" };
+		title.mExecutable = { "AirStrike3D.exe", "2c9da0a69cf0000ed22b75b04c4e47151030a320", 708608 };
 		title.mProgress.mHelicopters = { { "p_apache", true }, { "p_comanche", true }, { "p_apache_white", false },
 			{ "p_apache_impala", false }, { "p_comanche_white", false }, { "p_comanche_lava", false }, { "p_apache_blue", false },
 			{ "p_comanche_sand", false }, { "p_comanche_blue", false }, { "p_comanche_green", false } };
@@ -36,11 +37,15 @@ namespace
 			{ "data/pak1.apk", "b14737d501e32d78c23571bb77a79d39591fd3f0" },
 			{ "data/pak2.apk", "1f79bb6d47b8a81abce492a868207b90c20538e7" },
 			{ "data/pak3.apk", "4e196bbad8c24737cad89b13f9a78560d3eb6b89" },
-			{ "data/pak4.apk", "d8652c67440fbd35f4bae8f17035d04afff22d54" } } });
+			{ "data/pak4.apk", "d8652c67440fbd35f4bae8f17035d04afff22d54" } }, {
+#include "files-1.70-patch.inc"
+			} });
 		title.mVersions.push_back({ "1.70", {
 			{ "data/pak0.apk", "7dccc419306cf4ba2a5864f7d439399b013781cc" },
 			{ "data/pak1.apk", "b14737d501e32d78c23571bb77a79d39591fd3f0" },
-			{ "data/pak2.apk", "1f79bb6d47b8a81abce492a868207b90c20538e7" } } });
+			{ "data/pak2.apk", "1f79bb6d47b8a81abce492a868207b90c20538e7" } }, {
+#include "files-1.70.inc"
+			} });
 		return title;
 	}
 }

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"><defs>
+  <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff3b0"/>
+    <stop offset=".45" stop-color="#ff8a1a"/>
+    <stop offset="1" stop-color="#e8261a"/>
+  </linearGradient>
+  <radialGradient id="body" cx=".5" cy=".38" r=".7">
+    <stop offset="0" stop-color="#5a1e06" stop-opacity="0.85"/>
+    <stop offset="1" stop-color="#2a0904" stop-opacity="0.9299999999999999"/>
+  </radialGradient>
+  <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+    <stop offset=".5" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="ico" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset=".5" stop-color="#ffd24a"/>
+    <stop offset="1" stop-color="#ff8a1a"/>
+  </linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="7"/>
+  </filter>
+  <filter id="iglow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/>
+    <feFlood flood-color="#ffd24a" flood-opacity="0.95"/>
+    <feComposite in2="b" operator="in" result="g"/>
+    <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<g transform="translate(80.0,80.0) scale(0.95) translate(-80.0,-80.0)">
+  <path d="M54.0,26.0 L134.0,26.0 L134.0,106.0 L106.0,134.0 L26.0,134.0 L26.0,54.0 Z" fill="none" stroke="#ff8a1a" stroke-width="10" opacity="0.9" filter="url(#glow)"/>
+  <path d="M54.0,26.0 L134.0,26.0 L134.0,106.0 L106.0,134.0 L26.0,134.0 L26.0,54.0 Z" fill="url(#body)"/>
+  <path d="M54.0,26.0 L134.0,26.0 L134.0,106.0 L106.0,134.0 L26.0,134.0 L26.0,54.0 Z" fill="url(#sheen)"/>
+  <path d="M57.0,35.0 L125.0,35.0 L125.0,103.0 L103.0,125.0 L35.0,125.0 L35.0,57.0 Z" fill="none" stroke="#7a0d06" stroke-width="2" opacity=".9"/>
+  <path d="M54.0,26.0 L134.0,26.0 L134.0,106.0 L106.0,134.0 L26.0,134.0 L26.0,54.0 Z" fill="none" stroke="url(#rim)" stroke-width="4" stroke-linejoin="miter"/>
+  <g transform="translate(80.0,80.0) scale(1.05)" filter="url(#iglow)"><rect x="-20" y="-26" width="14" height="52" fill="url(#ico)" stroke="#1a0603" stroke-width="2.4" stroke-linejoin="round"/>
+<rect x="6" y="-26" width="14" height="52" fill="url(#ico)" stroke="#1a0603" stroke-width="2.4" stroke-linejoin="round"/></g>
+</g></svg>

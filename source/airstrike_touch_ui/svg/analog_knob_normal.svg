@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs>
+  <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffd24a"/>
+    <stop offset=".45" stop-color="#ff8a1a"/>
+    <stop offset="1" stop-color="#e8261a"/>
+  </linearGradient>
+  <radialGradient id="body" cx=".5" cy=".38" r=".7">
+    <stop offset="0" stop-color="#2a0f05" stop-opacity="0.62"/>
+    <stop offset="1" stop-color="#0c0503" stop-opacity="0.7"/>
+  </radialGradient>
+  <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.14"/>
+    <stop offset=".5" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="ico" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffe680"/>
+    <stop offset=".5" stop-color="#ff8a1a"/>
+    <stop offset="1" stop-color="#e8261a"/>
+  </linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="5"/>
+  </filter>
+  <filter id="iglow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="2.5" result="b"/>
+    <feFlood flood-color="#ff8a1a" flood-opacity="0.7"/>
+    <feComposite in2="b" operator="in" result="g"/>
+    <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+  <radialGradient id="knob" cx=".42" cy=".35" r=".75">
+    <stop offset="0" stop-color="#4a2010"/>
+    <stop offset=".6" stop-color="#220b04"/>
+    <stop offset="1" stop-color="#0a0302"/>
+  </radialGradient>
+  <circle cx="128.0" cy="128.0" r="92" fill="none" stroke="#ff8a1a" stroke-width="10" opacity="0.6" filter="url(#glow)"/>
+  <circle cx="128.0" cy="128.0" r="92" fill="url(#knob)" opacity=".95"/>
+  <circle cx="128.0" cy="128.0" r="92" fill="url(#sheen)"/>
+  <circle cx="128.0" cy="128.0" r="60" fill="none" stroke="#ff8a1a" stroke-width="2" opacity="0.5"/><circle cx="128.0" cy="128.0" r="44" fill="none" stroke="#ff8a1a" stroke-width="2" opacity="0.35"/>
+  <circle cx="128.0" cy="128.0" r="92" fill="none" stroke="url(#rim)" stroke-width="6"/>
+  <g transform="translate(128.0,128.0)" filter="url(#iglow)">
+    <circle r="16" fill="url(#ico)" stroke="#1a0603" stroke-width="2.4" stroke-linejoin="round"/>
+    <circle r="6" fill="#1a0603" opacity=".7"/>
+  </g>
+</svg>

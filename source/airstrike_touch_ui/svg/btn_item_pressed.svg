@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs>
+  <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff3b0"/>
+    <stop offset=".45" stop-color="#ff8a1a"/>
+    <stop offset="1" stop-color="#e8261a"/>
+  </linearGradient>
+  <radialGradient id="body" cx=".5" cy=".38" r=".7">
+    <stop offset="0" stop-color="#5a1e06" stop-opacity="0.85"/>
+    <stop offset="1" stop-color="#2a0904" stop-opacity="0.9299999999999999"/>
+  </radialGradient>
+  <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+    <stop offset=".5" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="ico" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset=".5" stop-color="#ffd24a"/>
+    <stop offset="1" stop-color="#ff8a1a"/>
+  </linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="7"/>
+  </filter>
+  <filter id="iglow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/>
+    <feFlood flood-color="#ffd24a" flood-opacity="0.95"/>
+    <feComposite in2="b" operator="in" result="g"/>
+    <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<g transform="translate(128.0,128.0) scale(0.95) translate(-128.0,-128.0)">
+  <path d="M88.0,28.0 L168.0,28.0 L228.0,88.0 L228.0,168.0 L168.0,228.0 L88.0,228.0 L28.0,168.0 L28.0,88.0 Z" fill="none" stroke="#ff8a1a" stroke-width="11" opacity="0.9" filter="url(#glow)"/>
+  <path d="M88.0,28.0 L168.0,28.0 L228.0,88.0 L228.0,168.0 L168.0,228.0 L88.0,228.0 L28.0,168.0 L28.0,88.0 Z" fill="url(#body)"/>
+  <path d="M88.0,28.0 L168.0,28.0 L228.0,88.0 L228.0,168.0 L168.0,228.0 L88.0,228.0 L28.0,168.0 L28.0,88.0 Z" fill="url(#sheen)"/>
+  <path d="M92.4,39.0 L163.6,39.0 L217.0,92.4 L217.0,163.6 L163.6,217.0 L92.4,217.0 L39.0,163.6 L39.0,92.4 Z" fill="none" stroke="#7a0d06" stroke-width="2" opacity=".9"/>
+  <path d="M88.0,28.0 L168.0,28.0 L228.0,88.0 L228.0,168.0 L168.0,228.0 L88.0,228.0 L28.0,168.0 L28.0,88.0 Z" fill="none" stroke="url(#rim)" stroke-width="5" stroke-linejoin="miter"/><rect x="119.0" y="34.0" width="18" height="3" fill="#ff8a1a" opacity=".8"/><rect x="119.0" y="219.0" width="18" height="3" fill="#ff8a1a" opacity=".8"/>
+  <g transform="translate(128.0,128.0) scale(1.25)" filter="url(#iglow)"><g transform="scale(1.15)">
+  <polygon points="0.0,-30.0 26.0,-15.0 26.0,15.0 0.0,30.0 -26.0,15.0 -26.0,-15.0" fill="url(#ico)" stroke="#1a0603" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="0.0,-21.0 18.2,-10.5 18.2,10.5 0.0,21.0 -18.2,10.5 -18.2,-10.5" fill="#1a0603" opacity=".85"/>
+  <path d="M4,-17 L-9,3 L-1,3 L-5,17 L9,-4 L1,-4 Z" fill="url(#ico)" stroke="#1a0603" stroke-width="1.2" stroke-linejoin="round"/>
+</g></g>
+</g></svg>

@@ -1,0 +1,12 @@
+// AirStrike 3D 1.70 (with the patch archives)'s data files (path, SHA-1, size): hanatoka-airstrike files <game folder>, the executables' lines left out
+{ "data/Settings.xml", "14a12aaaf3528b7f5d7dfefa7f66d70d504d3080", 1028 },
+{ "data/gfx/logo2s.tga", "4ff6dfba03980cd570c2816a3c53b50e91734aba", 65580 },
+{ "data/gfx/mc_cur.tga", "8fd2d62e57acc4a2fbbf8bd34a3760854aec3ec6", 812 },
+{ "data/menu/post_1.tga", "0f8097ef4fd81a1e8802c3b6e77ec55ad4ec3dbd", 32812 },
+{ "data/menu/post_2.tga", "c5d0d0afdaedae20dd915bab29cd42dfea6dd910", 24620 },
+{ "data/models/banner/banner.mdl", "64f3930206529699cf6c01f92f339cbab33f16b8", 9928 },
+{ "data/pak0.apk", "7dccc419306cf4ba2a5864f7d439399b013781cc", 16717041 },
+{ "data/pak1.apk", "b14737d501e32d78c23571bb77a79d39591fd3f0", 5175304 },
+{ "data/pak2.apk", "1f79bb6d47b8a81abce492a868207b90c20538e7", 3075496 },
+{ "data/pak3.apk", "4e196bbad8c24737cad89b13f9a78560d3eb6b89", 712541 },
+{ "data/pak4.apk", "d8652c67440fbd35f4bae8f17035d04afff22d54", 3736 },
