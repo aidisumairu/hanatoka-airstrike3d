@@ -9,6 +9,11 @@
 #include <string>
 
 
+namespace hanatoka::embedded
+{
+	std::vector<std::span<const uint8_t>> touchArt();		// source/airstrike_touch_ui/svg (hanatoka_embed_touch_art)
+}
+
 namespace
 {
 	hanatoka::airstrike::AirStrikeTitle makeTitle()
@@ -17,7 +22,7 @@ namespace
 		title.mInfo.mName = "AirStrike 3D";
 		title.mInfo.mOrganization = "Hanatoka";
 		title.mInfo.mFolderName = "airstrike3d";
-		title.mInfo.mVersion = "0.1.0";
+		title.mInfo.mVersion = "1.0.0";
 		title.mEngine = hanatoka::airstrike::EngineVersion::AirStrike3D;
 		title.mLogoImage = "";
 		// Its own menus (docs/game/menus.md "AirStrike 3D's menus": the main, quit, pause, start-game, Mission Complete and
@@ -46,6 +51,7 @@ namespace
 			{ "data/pak2.apk", "1f79bb6d47b8a81abce492a868207b90c20538e7" } }, {
 #include "files-1.70.inc"
 			} });
+		title.mTouchArt = hanatoka::embedded::touchArt();
 		return title;
 	}
 }
